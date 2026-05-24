@@ -1,0 +1,293 @@
+/* ---------------------------------------------------------------------------------- GERAL */
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+}
+.logo {
+    float: left;
+    width: 25%;
+    text-align: center;
+}
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+/* ---------------------------------------------------------------------------------- MENU SUPERIOR E ANIMAÇõES */
+.menu {
+    float: left;
+    width: 50%;
+    text-align: center;
+    margin-top: 75px;
+}
+
+.menu ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px 15px;
+    text-transform: uppercase;
+}
+
+.menu li > a{
+    color: #ddd ;
+    text-decoration: none;
+    font-weight: bold;
+    padding-bottom: 5px;
+
+    transform: scale(1);
+    transition: transform 0.3s;
+
+}
+
+.menu li > a:hover {
+    color: #ddd;
+    border-bottom: 2px solid #7BC23F;
+    transform: scale(1.1);
+}
+/* ---------------------------------------------------------------------------------- BOTÕES */
+/* GERAL*/
+.botoes {
+    float: left;
+    width: 25%;
+    text-align: center;
+    margin-top: 15px;
+}
+/* BOTÃO COMUM*/
+.bt-comum {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: normal;
+    font-size: 10px;
+    margin-top: 55px;
+    border-radius: 30px;
+    background: rgba(99, 126, 78, 1) 100% ;
+    
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+}
+/* TROCA DE COR - BOTÃO ORCAMENTO*/
+.bt-comum:hover {
+    color: black; 
+}
+/* BOTÃO ORCAMENTO*/
+.bt-orcamento {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 55px;
+    border-radius: 30px;
+    background: rgba(121, 194, 61, 1);
+    background: -moz-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(121, 194, 61, 1)), color-stop(100%, rgba(99, 126, 78, 1)));
+    background: -webkit-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -o-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -ms-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#79c23d', endColorstr='#637e4e', GradientType=1);
+    
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+}
+/* TROCA DE COR - BOTÃO ORCAMENTO*/
+.bt-orcamento:hover {
+    color: black; 
+}
+/* BOTÃO INÍCIO*/
+.bt-inicio {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 55px;
+    margin-bottom: 30px;
+    border-radius: 30px;
+    background: rgba(121, 194, 61, 1);
+    background: -moz-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(121, 194, 61, 1)), color-stop(100%, rgba(99, 126, 78, 1)));
+    background: -webkit-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -o-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -ms-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#79c23d', endColorstr='#637e4e', GradientType=1);
+    
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+
+}
+/* TROCA DE COR - BOTÃO INICIO*/
+.bt-inicio:hover {
+    color: black; 
+}
+
+/* BOTÃO INSTAGRAM*/
+.bt-instagram {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 55px;
+    border-radius: 30px;
+    background: linear-gradient(to right, #8134AF, #E1306C, #F77737);
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+
+}
+/* TROCA DE COR - BOTÃO INSTAGRAM*/
+.bt-instagram:hover {
+    color: black; 
+}
+
+/* ---------------------------------------------------------------------------------- CONFIGURAÇÃO DE TÍTULOS */
+/* TITLE - ANPLA*/
+h1{
+    margin: 0;
+    text-align: center;
+    color: rgba(121, 194, 61, 1);
+    font-size: 50px;
+    padding-top: 15%;
+    letter-spacing: normal;
+}
+/* SUB_TITLE - Analise e plan.. */
+h2{
+    margin: 0;
+    text-align: center;
+    color: rgba(121, 194, 61, 1);
+    font-size: 15px;
+    padding-top: 0%;
+    padding-bottom: 15%;
+    letter-spacing: normal;
+}
+/* LINK INSTAGRAM */
+h3 {
+    color:  rgba(121, 194, 61, 1);
+    padding-top: 0%;
+    padding-bottom: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+/* SUBSUBTITLE - Comentário - texto explicativo */
+h4 {
+    text-align: center;
+    color:  rgba(121, 194, 61, 1);
+    font-weight: normal;
+    font-size: 14px;
+}
+/* MENU TITLE */
+h5{
+    color: #fff;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+/* ---------------------------------------------------------------------------------- CONTAINERS */
+/* TOPO */
+#topo {
+    background: rgb(13, 30, 37);
+    overflow: hidden;
+    padding: 15px;
+}
+/* MEIO */
+#meio {
+    background: rgb(13, 30, 37);
+    text-align: center;
+    color: #ddd;
+    letter-spacing: 1px;
+    font-size: 15px;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 0;
+    padding-bottom: 10px;
+}
+/* RODAPE */
+#rodape {
+    margin: 0;
+    text-align: center;
+    color: #fff;
+    font-size: 12px;
+    font-weight: normal;
+    font-family: sans-serif;
+    padding-top: 0%;
+    letter-spacing: 8px;
+    background: rgb(13, 30, 37);
+    overflow: hidden;
+    padding: 20px;
+}
+/* ---------------------------------------------------------------------------------- MEDIA QUERY - RESPONSIVO*/
+@media only screen and (max-width: 767px) {
+    .logo, .menu, .botoes {
+        float: none;
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    .menu li {
+        display: block;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .menu li > a {
+        display: block;
+        color: #ddd;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 5px 0;
+    }
+
+    .menu li > a:hover {
+        color: #ddd;
+        border-bottom: none;
+    }
+}
+/*Botão flutuante de orcamento*/
+
+.bt-orc {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    position: fixed;
+    bottom: 80%; /* Ajuste a distância da borda inferior conforme necessário */
+    right: 20px; /* Ajuste a distância da borda direita conforme necessário */
+    width: 90px;
+    height: 90px;
+    background: rgba(121, 194, 61, 1);
+    background: -moz-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(121, 194, 61, 1)), color-stop(100%, rgba(99, 126, 78, 1)));
+    background: -webkit-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -o-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -ms-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#79c23d', endColorstr='#637e4e', GradientType=1);
+    
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px; /* Ajuste o tamanho do ícone conforme necessário */
+    color: #fff; /* Cor do ícone */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.bt-orc:hover {
+    color: black; 
+}
+
+/* Adiciona um efeito sutil de elevação ao botão */
+.bt-orc:active {
+    transform: translateY(2px);
+}

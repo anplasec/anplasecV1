@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: rgb(13, 30, 37);
+    font-family: 'Orbitron', sans-serif;
+}
+form {
+    width: 100%;
+    max-width: 30rem;
+    }
+
+label,
+input, 
+textarea,
+button,
+select {
+    display: block;
+}
+
+input,
+textarea,  
+button,
+select {
+    width: 100%;
+    font: inherit;
+    padding: 1.25rem;
+    font-weight: 700;
+}
+
+input,
+textarea,
+select {
+    margin-bottom: 1rem;
+    color: white;
+    background: rgb(16, 34, 40);
+    border: 0.125rem solid transparent;
+    border-radius: 1.125rem;
+    transition: border-color 0.3s;
+    box-shadow: 0.3s;
+}
+
+input:hover,
+input:focus,
+textarea:hover,
+textarea:focus,
+select:hover,
+select:focus {
+    outline:none;
+    border-color: #1d90f5;
+    box-shadow: 0 0 0 0.3125rem #26344a;
+}
+
+label {
+    margin-bottom: 0.5rem;
+    color: #84868f;
+}
+
+textarea {
+min-height: 12.5rem;
+resize: vertical;
+}
+
+button { 
+    border: none;
+    border-radius: 99px;
+    color: white;
+    cursor: pointer;
+    background: rgba(121, 194, 61, 1);
+    background: -moz-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(121, 194, 61, 1)), color-stop(100%, rgba(99, 126, 78, 1)));
+    background: -webkit-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -o-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -ms-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#79c23d', endColorstr='#637e4e', GradientType=1);
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+}
+button:hover,
+button:focus {
+    outline: none;
+    color: black;
+    background: rgba(121, 194, 61, 1);
+}
+
+button:disabled {
+    cursor: not-allowed;
+    background: rgb(16, 34, 40);
+
+}
+
+.success {
+    color: rgba(121, 194, 61, 1);
+
+}
+.error {
+    color: rgb(80, 194, 185);
+
+}
+
+h1{
+    margin: 0;
+    text-align: center;
+    color: rgba(121, 194, 61, 1);
+    font-size: 20px;
+    letter-spacing: normal;
+    padding-bottom: 20px;
+}
+
+
+/* Estilos para o reCAPTCHA */
+.custom-recaptcha {
+    margin-bottom: 20px; /* Ajuste conforme necessário */
+  }
+  
+  /* Estilos específicos para o reCAPTCHA, como largura, altura, etc. */
+  .custom-recaptcha > div {
+    width: 100%;
+    margin: 0 auto; /* Centraliza o reCAPTCHA */
+  }
+  
+  /* Estilos para o botão do reCAPTCHA */
+  .custom-recaptcha button {
+    background-color: #337ab7; /* Cor de fundo do seu botão */
+    color: #fff; /* Cor do texto do seu botão */
+    border-radius: 5px; /* Borda arredondada */
+    padding: 10px 20px; /* Espaçamento interno do botão */
+    cursor: pointer; /* Cursor ao passar o mouse sobre o botão */
+  }
+
+  .bt-inicio { 
+    border: none;
+    border-radius: 99px;
+    color: white;
+    cursor: pointer;
+    background: rgba(121, 194, 61, 1);
+    background: -moz-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(121, 194, 61, 1)), color-stop(100%, rgba(99, 126, 78, 1)));
+    background: -webkit-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -o-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: -ms-linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    background: linear-gradient(45deg, rgba(121, 194, 61, 1) 0%, rgba(99, 126, 78, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#79c23d', endColorstr='#637e4e', GradientType=1);
+    transition: background-color 0.3s, color 0.3s; /* Adiciona uma transição suave */
+    width: 100%;
+    font: inherit;
+    padding: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}

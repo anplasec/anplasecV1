@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style2.css">
+    <title>Orçamento - ANPLASEC</title>
+</head>
+<body>
+    <div class="logo">
+        <img src="assets/logo200.png" alt="ANPLASEC">
+    </div>
+    <h1>Solicitação de orçamento.</h1>
+    <form action="" method="POST">
+    <input type="hidden" name="_next" value="">
+
+    <label for="Nome">Nome completo:</label>
+    <input type="text" name="Nome"  id="Nome" placeholder="Digite o seu nome completo." required />
+
+    <label for="Nome_da_empresa">Nome da empresa:</label>
+    <input type="text" name="Nome_da_empresa"  id="Nome_da_empresa" placeholder="Digite 'Pessoal' caso não possua uma empresa." required />
+
+    <label for="E-Mail">E-Mail:</label>
+    <input type="email" name="E-Mail" id="E-Mail" placeholder="Digite o e-mail para contato." required />
+
+    <label for="Telefone_para_Contato">Telefone para contato com DDD:</label>
+    <input type="tel" id="Telefone_para_Contato" name="Telefone_para_Contato" pattern="[0-9]{2}[0-9]{8,9}" placeholder="Digite apenas números." required>
+
+    <label for="Servico_Selecionado">Selecione o serviço desejado:</label>
+    <select id="Servico_Selecionado" name="Servico_Selecionado" required>
+        <option value="" disabled selected hidden>Selecione um serviço</option>
+        <option value="Treinamento_Pessoal">Treinamento pessoal</option>
+        <option value="Treinamento_Equipes">Treinamento de equipes</option>
+        <option value="Consultoria">Consultoria</option>
+        <option value="Ethical_Hacking">Ethical hacking</option>
+        <option value="Recuperacao_Dados">Recuperação de dados</option>
+        <option value="Recuperacao_Conta">Recuperação de conta de mídia social</option>
+    </select>
+    <br><br>
+
+    <label for="Mensagem">Mensagem</label>
+    <textarea name="Mensagem" id="Mensagem" placeholder="Digite um breve texto sobre a necessidade dos nossos serviços." required ></textarea>
+    
+    <button type="submit">Enviar</button>
+</form>
+</body>
+</html>
+
+
